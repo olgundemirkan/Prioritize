@@ -1,4 +1,4 @@
-# [Prioritize (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3756218156)
+# [Prioritize (Continued 1.7)](https://steamcommunity.com/sharedfiles/filedetails/?id=3756218156)
 
 
 ![Image](https://img.litet.net/logos/Info.png)
@@ -10,11 +10,20 @@ Sourced code from https://github.com/emipa606/Prioritize.git
 ## Renewer Message
 
 It is one of my idea that going to build. BTW it is already built, and it is way better than my idea.
-As no other compactable version. Here I renew it compactable to 1.6 via AI. Below desciption I just updated the github link.
-If there is issue fix I might assist, but in future I might not have time to duel with it.
-Therefore highly apperiate if any proper version raise.
+As no other compatible version, I continued it for 1.6 and now for 1.7 (1.7 Continued) via AI. Below description I just updated the github link.
+If there is an issue, I might assist, but in the future I might not have time to deal with it.
+Therefore, highly appreciate if any proper version raises.
 
 Thanks InsertKeys for Creation and Thanks Mile for the kindly renewal!
+
+## What's new in 1.7.0 (1.7 Continued)
+
+- Ported to RimWorld 1.7
+- Added Turkish localization
+- Shortened the "Priority filter" button caption so it fits on one line
+- Fixed "Invalid ThingRequest" errors from WorkGiver Fish
+- Fixed construction priority handling for 1.7 (failed frames, blueprint replacement)
+- Existing saves keep their priority data
 
 ![Image](https://img.litet.net/logos/Abandoned.png)
 	
@@ -89,4 +98,4 @@ Non steam download https://github.com/kpqi5858/Prioritize/releases/tag/v1.1
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/Prioritize?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3276664162) | tags: jobs, prioritization
+[![Image](https://img.shields.io/github/v/release/olgundemirkan/Prioritize?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3756218156) | tags: jobs, prioritization

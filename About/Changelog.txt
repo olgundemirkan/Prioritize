@@ -1,5 +1,16 @@
 # Changelog for Prioritize
 
+1.7.0 - Continued for RimWorld 1.7 (1.7 Continued)
+- Ported to RimWorld 1.7 (net10.0, Harmony 3); assembly and defs moved to 1.7/
+- Added Turkish localization
+- Shortened the "Thing priority filter" gizmo caption to "Priority filter" so it fits on one line instead of overlapping the icon
+- Fixed "Invalid ThingRequest" errors from WorkGiver Fish (and other scanners without a thing request) caused by forcing the prioritized work scan in 1.7
+- Fixed the Frame.FailConstruction transpiler for the 1.7 GenSpawn.Spawn signature; failed frames now give their priority back to the blueprint
+- Hardened save loading: PSaveData and PriorityGameComponent bind reliably regardless of component order, and FinalizeInit always binds the loaded save
+- Added null guards for blueprint replacement, map priority data and work giver priority lookups
+- Save data format is unchanged; existing saves keep their priority grids and thing priorities
+
+
 1.6.0 - Updated for RimWorld 1.6
 
 

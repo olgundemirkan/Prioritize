@@ -6,10 +6,24 @@ public static class PriorityUtils
 {
     public static float GetPriority(Thing t)
     {
-        float pr = MainMod.save.TryGetThingPriority(t, out var pri) ? pri : 0;
+        if (t == null)
+        {
+            return 0f;
+        }
+
+        float pr = 0;
+        if (MainMod.save != null && MainMod.save.TryGetThingPriority(t, out var pri))
+        {
+            pr = pri;
+        }
+
         if (t.Map != null && t.Position.InBounds(t.Map))
         {
-            pr += PSaveData.GetPriorityMapData(t.Map).GetPriorityAt(t.Position);
+            var mapData = PSaveData.GetPriorityMapData(t.Map);
+            if (mapData != null)
+            {
+                pr += mapData.GetPriorityAt(t.Position);
+            }
         }
 
         if (PrioritizeMod.Instance.Settings.UseLowerAsHighPriority)

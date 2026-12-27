@@ -9,6 +9,11 @@ public class Blueprint_TryReplaceWithSolidThing
 {
     public static void Postfix(Blueprint __instance, Thing createdThing)
     {
+        if (createdThing == null || MainMod.save == null)
+        {
+            return;
+        }
+
         if (MainMod.save.TryGetThingPriority(__instance, out var pri))
         {
             MainMod.save.SetThingPriority(createdThing, pri);

@@ -1,5 +1,4 @@
-﻿using Mlie;
-using UnityEngine;
+﻿using UnityEngine;
 using Verse;
 
 namespace Prioritize;
@@ -22,7 +21,7 @@ internal class PrioritizeMod : Mod
     {
         Instance = this;
         Settings = GetSettings<PrioritizeSettings>();
-        currentVersion = VersionFromManifest.GetVersionFromModMetaData(content.ModMetaData);
+        currentVersion = content.ModMetaData?.ModVersion;
     }
 
     /// <summary>

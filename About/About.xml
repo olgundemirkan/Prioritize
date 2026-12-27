@@ -1,9 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Prioritize (Continued)</name>
+  <name>Prioritize (Continued 1.7)</name>
   <packageId>philip2p2026.Prioritize</packageId>
   <author>InsertKey</author>
-  <url>https://github.com/philip2p2026-git/Prioritize</url>
+  <url>https://github.com/olgundemirkan/Prioritize</url>
   <supportedVersions>
     <li>1.0</li>
     <li>1.1</li>
@@ -12,6 +12,7 @@
     <li>1.4</li>
     <li>1.5</li>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies>
     <li>
@@ -31,18 +32,26 @@ Sourced code from https://github.com/emipa606/Prioritize.git
 
 [h1]Renewer Message[/h1]
 It is one of my idea that going to build. BTW it is already built, and it is way better than my idea. 
-As no other compactable version. Here I renew it compactable to 1.6 via AI. Below desciption I just updated the github link.
-If there is issue fix I might assist, but in future I might not have time to duel with it.
-Therefore highly apperiate if any proper version raise.
+As no other compatible version, I continued it for 1.6 and now for 1.7 (1.7 Continued) via AI. Below description I just updated the github link.
+If there is an issue, I might assist, but in the future I might not have time to deal with it.
+Therefore, highly appreciate if any proper version raises.
 
 Thanks InsertKeys for Creation and Thanks Mile for the kindly renewal!
+
+[h1]What's new in 1.7.0 (1.7 Continued)[/h1]
+- Ported to RimWorld 1.7
+- Added Turkish localization
+- Shortened the "Priority filter" button caption so it fits on one line
+- Fixed "Invalid ThingRequest" errors from WorkGiver Fish
+- Fixed construction priority handling for 1.7 (failed frames, blueprint replacement)
+- Existing saves keep their priority data
 
 [*][b]Support the mod:[/b] [url=https://buymeacoffee.com/philip2p2026]Buy Me a Coffee[/url]
 [/list]
 
 [img]https://img.litet.net/logos/Abandoned.png[/img]
 
-[url=https://github.com/philip2p2026-git/Prioritize][img]https://img.litet.net/logos/Github.png[/img][/url]
+[url=https://github.com/olgundemirkan/Prioritize][img]https://img.litet.net/logos/Github.png[/img][/url]
 
 [table]
     [tr]
@@ -114,6 +123,6 @@ Non steam download https://github.com/kpqi5858/Prioritize/releases/tag/v1.1
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
 [/list] 
 
-[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3276664162][img]https://img.shields.io/github/v/release/philip2p2026-git/Prioritize?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags: jobs, prioritization</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.0</modVersion>
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3756218156][img]https://img.shields.io/github/v/release/olgundemirkan/Prioritize?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags: jobs, prioritization</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
 </ModMetaData>

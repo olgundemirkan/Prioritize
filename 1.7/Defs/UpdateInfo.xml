@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<TabulaRasa.UpdateDef Abstract="true" Name="Prioritize_UpdateInfoBase">
+		<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3756218156</linkUrl>
+		<banner>UpdateInfo/Prioritize</banner>
+	</TabulaRasa.UpdateDef>
+	<TabulaRasa.UpdateDef ParentName="Prioritize_UpdateInfoBase" MayRequire="neronix17.toolbox">
+		<defName>Prioritize_1_7_0</defName>
+		<date>2026/12/27</date>
+		<content>Continued for RimWorld 1.7 - Turkish localization added, WorkGiver Fish error fixed, priority handling fixes and more.</content>
+	</TabulaRasa.UpdateDef>
+</Defs>

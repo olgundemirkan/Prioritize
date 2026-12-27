@@ -6,16 +6,20 @@ namespace Prioritize.HarmonyPatches;
 [HarmonyPatch(typeof(Game), nameof(Game.FinalizeInit))]
 public class Game_FinalizeInit
 {
-    public static void Prefix()
+    public static void Prefix(Game __instance)
     {
-        if (MainMod.save == null)
+        var save = __instance.GetComponent<PSaveData>();
+        if (save == null)
         {
             Log.Message(
                 "FinalizeInit called but no Prioritize mod save loaded, Probably new game start, or bug. (Should be harmless message)");
-            MainMod.save = new PSaveData(Current.Game);
+            save = new PSaveData(__instance);
+            __instance.components.Add(save);
+            MainMod.save = save;
             return;
         }
 
-        MainMod.save.ClearUnusedThingPriority();
+        MainMod.save = save;
+        save.ClearUnusedThingPriority();
     }
 }

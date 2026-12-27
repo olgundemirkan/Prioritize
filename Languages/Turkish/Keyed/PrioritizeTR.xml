@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <P_UseUnsafePatchesTitle>Güvensiz yamaları kullan</P_UseUnsafePatchesTitle>
+  <P_UseUnsafePatchesDesc>Daha fazla şeyin önceliklendirilmesine izin verir, ancak güvensizdir.</P_UseUnsafePatchesDesc>
+  <P_UseLowerAsHighPriorityTitle>Düşük önceliği yüksek öncelik olarak kullan</P_UseLowerAsHighPriorityTitle>
+  <P_UseLowerAsHighPriorityDesc>-32766 (düşük öncelik)~32768 (yüksek) değerlerini -32766 (yüksek öncelik)~32768 (düşük öncelik) olarak değiştirir.</P_UseLowerAsHighPriorityDesc>
+  <P_CurrentModVersion>Kurulu mod sürümü: {0}</P_CurrentModVersion>
+  <P_DesignatorThingLabel>Eşya Önceliği</P_DesignatorThingLabel>
+  <P_DesignatorThingDesc>Planları, işaretlemeleri vb. önceliklendirir.</P_DesignatorThingDesc>
+  <P_DesignatorCellLabel>Hücre Önceliği</P_DesignatorCellLabel>
+  <P_DesignatorCellDesc>Ekim, o hücredeki eşyalar vb. önceliklendirir.</P_DesignatorCellDesc>
+  <P_ShowPriority>Önceliği göster</P_ShowPriority>
+  <P_Cell>Hücre</P_Cell>
+  <P_Thing>Eşya</P_Thing>
+  <P_Items>Eşyalar</P_Items>
+  <P_Building>Binalar</P_Building>
+  <P_Designations>İşaretlemeler</P_Designations>
+  <P_Auto>Otomatik</P_Auto>
+  <P_SelectionOptions>Öncelik filtresi</P_SelectionOptions>
+  <P_SelectionOptionsDesc>Eşya Önceliği işaretçisi için filtre.</P_SelectionOptionsDesc>
+  <P_SetPriority>Öncelik ayarla</P_SetPriority>
+  <P_SetPriorityDesc>-32766~32768 arasında öncelik ayarlar.\nÖncelik işaretçisini kullanıyorsanız önceliği 0 yapmak için bu düğmeye tıklayın.</P_SetPriorityDesc>
+</LanguageData>

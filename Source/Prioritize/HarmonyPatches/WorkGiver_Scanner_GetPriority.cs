@@ -9,12 +9,22 @@ public class WorkGiver_Scanner_GetPriority
 {
     public static void Postfix(Pawn pawn, TargetInfo t, ref float __result, WorkGiver_Scanner __instance)
     {
-        if (!pawn.IsPlayerControlled)
+        if (!pawn.IsPlayerControlled || MainMod.save == null)
         {
             return;
         }
 
         var m = pawn.Map ?? t.Map;
+        if (m == null || !t.IsValid)
+        {
+            return;
+        }
+
+        var cell = t.Cell;
+        if (!cell.InBounds(m))
+        {
+            return;
+        }
 
         var priority = 0f;
 
@@ -23,7 +33,11 @@ public class WorkGiver_Scanner_GetPriority
             priority += MainMod.save.TryGetThingPriority(t.Thing, out var pri) ? pri + 0.1f : 0;
         }
 
-        priority += PSaveData.GetPriorityMapData(m).GetPriorityAt(t.Cell);
+        var mapData = PSaveData.GetPriorityMapData(m);
+        if (mapData != null)
+        {
+            priority += mapData.GetPriorityAt(cell);
+        }
 
         if (PrioritizeMod.Instance.Settings.UseLowerAsHighPriority)
         {

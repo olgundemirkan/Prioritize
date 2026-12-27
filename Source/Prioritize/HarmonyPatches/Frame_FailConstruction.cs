@@ -1,4 +1,5 @@
 ﻿using System.Collections.Generic;
+using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
 using RimWorld;
@@ -24,10 +25,8 @@ public class Frame_FailConstruction
                 patchphase = 2;
             }
 
-            if (inst.operand == typeof(GenSpawn).GetMethod(nameof(GenSpawn.Spawn),
-                [
-                    typeof(Thing), typeof(IntVec3), typeof(Map), typeof(Rot4), typeof(WipeMode), typeof(bool)
-                ]))
+            if (inst.operand is MethodInfo method && method.DeclaringType == typeof(GenSpawn) &&
+                method.Name == nameof(GenSpawn.Spawn))
             {
                 patchphase = 1;
             }
@@ -36,6 +35,11 @@ public class Frame_FailConstruction
 
     public static void FixPriority(Thing fromFrame, Thing toBlueprint)
     {
+        if (fromFrame == null || toBlueprint == null || MainMod.save == null)
+        {
+            return;
+        }
+
         if (MainMod.save.TryGetThingPriority(fromFrame, out var pri))
         {
             MainMod.save.SetThingPriority(toBlueprint, pri);

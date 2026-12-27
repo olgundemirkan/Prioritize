@@ -8,7 +8,11 @@ public class PriorityGameComponent : GameComponent
 {
     public PriorityGameComponent(Game game)
     {
-        MainMod.save = game.GetComponent<PSaveData>();
+        var save = game.GetComponent<PSaveData>();
+        if (save != null)
+        {
+            MainMod.save = save;
+        }
     }
 
     public override void GameComponentTick()

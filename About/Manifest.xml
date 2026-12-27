@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Manifest>
   <identifier>Prioritize</identifier>
-  <version>1.6.0</version>
+  <version>1.7.0</version>
   <dependencies />
   <incompatibleWith />
   <loadBefore />
   <loadAfter />
-  <manifestUri>https://raw.githubusercontent.com/emipa606/Prioritize/master/About/Manifest.xml</manifestUri>
-  <downloadUri>https://github.com/emipa606/Prioritize/releases</downloadUri>
+  <manifestUri>https://raw.githubusercontent.com/olgundemirkan/Prioritize/main/About/Manifest.xml</manifestUri>
+  <downloadUri>https://github.com/olgundemirkan/Prioritize/releases</downloadUri>
 </Manifest>
 

@@ -13,6 +13,7 @@ public class PSaveData : GameComponent
 
     public PSaveData(Game game)
     {
+        MainMod.save = this;
     }
 
     public bool TryGetThingPriority(Thing t, out int pri)
